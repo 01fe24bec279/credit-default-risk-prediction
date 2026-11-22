@@ -126,6 +126,34 @@ with col1:
 with col2:
     st.metric("Precision", "46.70%")
 
+st.markdown("### Model Metrics Comparison")
+
+metrics_df = pd.DataFrame({
+    "Metric": ["Accuracy", "Precision", "Recall", "F1-Score"],
+    "Score": [75.96, 46.70, 61.30, 53.01]
+})
+
+fig = go.Figure(
+    data=[
+        go.Bar(
+            x=metrics_df["Metric"],
+            y=metrics_df["Score"],
+            text=metrics_df["Score"].astype(str) + "%",
+            textposition="auto"
+        )
+    ]
+)
+
+fig.update_layout(
+    title="Validation Performance Metrics",
+    yaxis_title="Score (%)",
+    yaxis_range=[0, 100],
+    template="plotly_dark",
+    height=400
+)
+
+st.plotly_chart(fig, use_container_width=True)
+
 st.info(
     "The model prioritizes identifying potential defaulters while balancing "
     "precision and recall. These metrics are based on validation performance."

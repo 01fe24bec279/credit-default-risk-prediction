@@ -463,6 +463,7 @@ if st.button("🔍 Predict Credit Default Risk", use_container_width=True):
         risk_category = "High Risk"
         st.error(f"🔴 {risk_category}")
 
+st.caption("Risk category reflects probability ranges, while the prediction is based on a 50% classification threshold.")
     # Final prediction
     if prediction == 1:
         st.error("⚠️ Model Prediction: Likely to Default")

@@ -98,19 +98,38 @@ st.sidebar.markdown("📈 Model Insights")
 
 st.subheader("Credit Risk Overview")
 
-col1, col2, col3 = st.columns(3)
+st.markdown("### Model Performance")
+
+col1, col2, col3, col4 = st.columns(4)
 
 with col1:
     st.metric("Model", "LightGBM")
 
 with col2:
-    st.metric("Model Accuracy", "75.96%")
+    st.metric("Accuracy", "75.96%")
 
 with col3:
-    st.metric("ROC-AUC Score", "0.772")
+    st.metric("ROC-AUC", "0.772")
+
+with col4:
+    st.metric("F1-Score", "0.530")
 
 st.divider()
 
+st.markdown("### Classification Performance")
+
+col1, col2 = st.columns(2)
+
+with col1:
+    st.metric("Recall", "61.30%")
+
+with col2:
+    st.metric("Precision", "46.70%")
+
+st.info(
+    "The model prioritizes identifying potential defaulters while balancing "
+    "precision and recall. These metrics are based on validation performance."
+)
 # --------------------------------------------------
 # MODEL INFORMATION
 # --------------------------------------------------

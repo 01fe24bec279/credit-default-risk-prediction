@@ -221,10 +221,7 @@ if selected_page == "📊 Dashboard":
     customers who may have a higher likelihood of default.
     """)
 
-    st.info(
-        "This tool is intended for educational and analytical purposes. "
-        "Predictions should not be used as the sole basis for financial decisions."
-    )
+   
 
 
 # ==================================================

@@ -88,9 +88,12 @@ st.sidebar.info(
 )
 
 st.sidebar.markdown("### Navigation")
-st.sidebar.markdown("📊 Dashboard")
-st.sidebar.markdown("🧾 Credit Assessment")
-st.sidebar.markdown("📈 Model Insights")
+
+selected_page = st.sidebar.radio(
+    "Go to",
+    ["📊 Dashboard", "📄 Credit Assessment", "📈 Model Insights"],
+    label_visibility="collapsed"
+)
 
 # --------------------------------------------------
 # DASHBOARD OVERVIEW

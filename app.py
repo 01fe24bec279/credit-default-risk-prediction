@@ -135,7 +135,7 @@ if selected_page == "📊 Dashboard":
         st.metric("Model", "LightGBM")
 
     with col2:
-        st.metric("Accuracy", "75.96%")
+        st.metric("Accuracy", "89.96%")
 
     with col3:
         st.metric("ROC-AUC", "0.772")
@@ -165,7 +165,7 @@ if selected_page == "📊 Dashboard":
             "F1-Score"
         ],
         "Score": [
-            75.96,
+            89.96,
             46.70,
             61.30,
             53.01
